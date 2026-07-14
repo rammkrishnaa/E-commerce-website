@@ -12,7 +12,7 @@ import Shop from './Shop';
 function App() {
   return (
     <CartProvider>
-      <Router basename='/E-commerce-website'>
+      <Router basename={import.meta.env.BASE_URL}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/checkout" element={<Checkout />} />
